@@ -1,0 +1,1 @@
+This is GAN for cifer10 dataset.
